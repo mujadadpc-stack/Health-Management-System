@@ -12,9 +12,9 @@ This project is developed to improve healthcare administration by providing a us
 ✅ Patient Self-Service Features<br>
 ✅ Modern and Responsive JavaFX Interface<br>
 
-🛠️ Tech Stack:
-• Java 21
-• JavaFX 25
-• Maven
-• Jakarta Mail API
-• Object-Oriented Programming (OOP)
+🛠️ Tech Stack:<br>
+• Java 21<br>
+• JavaFX 25<br>
+• Maven<br>
+• Jakarta Mail API<br>
+• Object-Oriented Programming (OOP)<br>
