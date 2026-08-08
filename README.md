@@ -1,3 +1,4 @@
+Author - Mujadad Hussain<br>
 This project is developed to improve healthcare administration by providing a user-friendly platform for managing patients, doctors, appointments, and emergency cases efficiently.
 
 <br>
