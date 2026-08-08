@@ -1,14 +1,16 @@
 This project is developed to improve healthcare administration by providing a user-friendly platform for managing patients, doctors, appointments, and emergency cases efficiently.
 
-✨ Key Features:
-✅ Role-based Authentication (Admin & Patient Portals)
-✅ Healthcare Dashboard with Real-Time Insights
-✅ Patient & Doctor Management
-✅ Appointment Scheduling System
-✅ Emergency Case Prioritization
-✅ Email Notification Integration
-✅ Patient Self-Service Features
-✅ Modern and Responsive JavaFX Interface
+<br>
+
+✨ Key Features:<br>
+✅ Role-based Authentication (Admin & Patient Portals)<br>
+✅ Healthcare Dashboard with Real-Time Insights<br>
+✅ Patient & Doctor Management<br>
+✅ Appointment Scheduling System<br>
+✅ Emergency Case Prioritization<br>
+✅ Email Notification Integration<br>
+✅ Patient Self-Service Features<br>
+✅ Modern and Responsive JavaFX Interface<br>
 
 🛠️ Tech Stack:
 • Java 21
